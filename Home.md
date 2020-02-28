@@ -1,0 +1,9 @@
+![Revature Logo](https://revature.com/wp-content/uploads/2017/12/revature-logo-600x219.png)
+1. [What is RMS UI?](#What-is-RMS-UI)
+2. [How it works](#How-it-works)
+
+# What is RMS UI?
+The Resource Management System User Interface enables interaction between a user and the application. 
+
+# How it works
+The UI consists of several web technologies such as React, Redux, Axios, and Bootstrap Reactstrap.
