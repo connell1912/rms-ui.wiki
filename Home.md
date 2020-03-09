@@ -1,4 +1,4 @@
-![ReactLifecyle](https://cdn.discordapp.com/attachments/686602349652738048/686659579446034560/LNQwH.png)![Revature Logo](https://revature.com/wp-content/uploads/2017/12/revature-logo-600x219.png)
+![Revature Logo](https://revature.com/wp-content/uploads/2017/12/revature-logo-600x219.png)
 1. [What is RMS UI?](#What-is-RMS-UI)
 2. [How it works](#How-it-works)
 
