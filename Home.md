@@ -3,7 +3,7 @@
 2. [How it works](#How-it-works)
 
 # What is RMS UI?
-The Resource Management System User Interface enables interaction between a user and the application. 
+The Resource Management System User Interface enables interaction between a user and the application. The sleek, elegant, and simple design makes the user experience sophisticated and friendly. Fast loading on demand (thanks to transaction management). 
 
 # How it works
 The UI consists of several web technologies such as React, Redux, Axios, and Bootstrap Reactstrap.
