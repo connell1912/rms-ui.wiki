@@ -8,4 +8,5 @@ The Resource Management System User Interface enables interaction between a user
 # How it works
 The User Interface consists of several web technologies such as React, Redux, Axios, and Bootstrap Reactstrap.
 ![Lifecyle](https://cdn.discordapp.com/attachments/686602349652738048/686659579446034560/LNQwH.png)
+
 The UI utilizes TypeScript React beacause React enables the creation of large web application without reloading the page. React is fast and scalable. React components are written in TypeScript because it enables runtime static type checking. It is also developed with Redux since it enables state sharing across components by storing the states into a store.
